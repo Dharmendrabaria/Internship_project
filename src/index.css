@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --ug-red: #E53935;
+    --ug-red-dark: #C62828;
+    --ug-blue: #173B67;
+    --ug-navy: #10243A;
+    --ug-bg: #F5F7FA;
+    --ug-border: #E8EDF3;
+    --ug-text: #273444;
+    --ug-muted: #687586;
+  }
+
+  html {
+    font-family: 'Noto Sans Gujarati', 'Inter', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  html[lang="en"] {
+    font-family: 'Inter', 'Noto Sans Gujarati', sans-serif;
+  }
+
+  html[lang="hi"] {
+    font-family: 'Noto Sans Devanagari', 'Inter', sans-serif;
+  }
+}
+
+/* Smooth breaking news ticker */
+@keyframes ug-ticker {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-ug-ticker {
+  display: flex;
+  width: max-content;
+  animation: ug-ticker 38s linear infinite;
+}
+
+.animate-ug-ticker:hover {
+  animation-play-state: paused;
+}
